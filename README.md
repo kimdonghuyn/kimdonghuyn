@@ -1,5 +1,4 @@
 <h1 align="center">안녕하세요, 김동현입니다 👋</h1>
-<p align="center">백엔드 개발자 · Java / Spring Boot 로 교육 서비스를 만듭니다</p>
 
 <p align="center">
   <a href="https://kimdonghuyn.github.io/"><img src="https://img.shields.io/badge/Blog-kimdonghuyn.github.io-16191d?style=for-the-badge&logo=jekyll&logoColor=white" alt="Blog"></a>
