@@ -1,10 +1,6 @@
-<h1 align="center">안녕하세요, 김동현입니다 👋</h1>
+# 안녕하세요, 김동현입니다 👋
 
-<p align="center">
-  <a href="https://kimdonghuyn.github.io/"><img src="https://img.shields.io/badge/Blog-kimdonghuyn.github.io-16191d?style=for-the-badge&logo=jekyll&logoColor=white" alt="Blog"></a>
-</p>
-
----
+일하다 막힌 문제와 공부한 것을 [블로그](https://kimdonghuyn.github.io/)에 적습니다.
 
 ## 🎮 Daily Study 현황
 
